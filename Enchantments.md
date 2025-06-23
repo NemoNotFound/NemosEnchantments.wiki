@@ -8,7 +8,7 @@ Not even death will make you lose this item.
 **Anvil Cost:** 30 <br>
 **Applicable To:** All Items <br>
 **Available in Enchanting Table:** No <br>
-**Tradeable with Villagers:** Yes
+**Tradeable with Villagers:** Yes   
 **Not compatible with:** Curses
 <br>
 <br>
@@ -91,5 +91,5 @@ Turns lava into magma blocks.
 **Anvil Cost:** 4 <br>
 **Applicable To:** Foot Armor <br>
 **Available in Enchanting Table:** No <br>
-**Tradeable with Villagers:** Yes
+**Tradeable with Villagers:** Yes   
 **Not compatible with:** Depth Strider & Frost Walker
