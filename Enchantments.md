@@ -80,6 +80,7 @@ Now, you can break crops in an area of A x A x A, where A = 2 * Enchantment Leve
 **Applicable To:** Hoes <br>
 **Available in Enchanting Table:** Yes <br>
 **Tradeable with Villagers:** Yes <br>
+<br><br>
 
 # Magma Walker
 ## Description
